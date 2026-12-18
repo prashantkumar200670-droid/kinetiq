@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: kinetiq
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/config
+    envVars:
+      - key: AI_API_KEY
+        sync: false   # optional: paste your key in the Render dashboard
+      - key: AI_MODEL
+        value: gpt-4o-mini
